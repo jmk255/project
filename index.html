@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="개인 포트폴리오 — 프론트엔드 개발자">
+  <title>Portfolio | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="홈으로 이동">
+        <span class="logo__text">Do it!</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="주요 내비게이션">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__greeting">안녕하세요, 저는</p>
+          <h1 class="hero__title">
+            <span class="hero__name">장민규</span>
+            <span class="hero__role">프론트엔드 개발자</span>
+          </h1>
+          <p class="hero__desc">
+            사용자 경험을 중시하는 웹 개발자입니다. 깔끔한 UI와
+            반응형 디자인으로 아이디어를 현실로 만듭니다.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+            <a href="#contact" class="btn btn--outline">연락하기</a>
+          </div>
+        </div>
+      </div>
+      <a href="#projects" class="hero__scroll" aria-label="프로젝트 섹션으로 스크롤">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__label">Selected Work</span>
+          <h2 class="section__title">프로젝트</h2>
+          <p class="section__desc">최근에 작업한 프로젝트들입니다.</p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project-card">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                alt="E-Commerce Dashboard 프로젝트"
+                class="project-card__image"
+                width="400"
+                height="250"
+                loading="lazy"
+              >
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="E-Commerce Dashboard 상세 보기">View →</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+              </div>
+              <h3 class="project-card__title">E-Commerce Dashboard</h3>
+              <p class="project-card__desc">
+                실시간 매출 데이터와 재고 관리를 제공하는 관리자 대시보드입니다.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
+                alt="Task Flow App 프로젝트"
+                class="project-card__image"
+                width="400"
+                height="250"
+                loading="lazy"
+              >
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="Task Flow App 상세 보기">View →</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Vue.js</span>
+                <span class="tag">Firebase</span>
+              </div>
+              <h3 class="project-card__title">Task Flow App</h3>
+              <p class="project-card__desc">
+                팀 협업을 위한 칸반 보드 기반 업무 관리 웹 애플리케이션입니다.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80"
+                alt="Weather Insight 프로젝트"
+                class="project-card__image"
+                width="400"
+                height="250"
+                loading="lazy"
+              >
+              <div class="project-card__overlay">
+                <a href="#" class="project-card__link" aria-label="Weather Insight 상세 보기">View →</a>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">API</span>
+              </div>
+              <h3 class="project-card__title">Weather Insight</h3>
+              <p class="project-card__desc">
+                위치 기반 날씨 정보와 7일 예보를 제공하는 반응형 웹 서비스입니다.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="container contact__inner">
+        <header class="section__header section__header--left">
+          <span class="section__label">Get in Touch</span>
+          <h2 class="section__title">Contact</h2>
+          <p class="section__desc">
+            프로젝트 문의나 협업 제안을 환영합니다.<br>
+            아래 양식을 작성해 주세요.
+          </p>
+        </header>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">이름</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="장민규"
+              required
+              autocomplete="name"
+            >
+            <span class="form-error" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">이메일</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="hello@example.com"
+              required
+              autocomplete="email"
+            >
+            <span class="form-error" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">메시지</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-textarea"
+              placeholder="메시지를 입력해 주세요..."
+              rows="5"
+              required
+            ></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">메시지 보내기</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Portfolio. All rights reserved.</p>
+      <div class="footer__social">
+        <a href="#" class="footer__link" aria-label="GitHub">GitHub</a>
+        <a href="#" class="footer__link" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
